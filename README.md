@@ -1,5 +1,18 @@
 # ATS — XAUUSD Laboratory
 
+**A safe research lab for AI-assisted gold (XAUUSD) trading: AI suggests, a strict rulebook decides.**
+
+| | |
+|---|---|
+| **What it is** | A research and paper-trading laboratory where AI agents propose strategy ideas and a separate authorization kernel decides what may run. |
+| **Why it matters** | It explores AI in trading without ever letting an AI place orders on its own. Unknown or suspicious market data is rejected, not guessed. |
+| **Status** | Paper trading only. There is **no proven profitability**; strategies are research-only. Live order routing is not built. |
+| **Built with** | Python 3.11 backend (strict lint, types and tests) and a TypeScript control-center dashboard; MetaTrader 5 for market data. |
+
+*Not financial advice. Nothing here recommends buying or selling anything.*
+
+---
+
 ATS is a deterministic XAUUSD research and trading laboratory: AI and managed
 agents propose; the ATS authorization kernel and portfolio authority authorize.
 MetaTrader supplies broker observations through `market/metatrader/`. Step 1 adds
