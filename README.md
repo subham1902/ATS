@@ -1,4 +1,18 @@
+<div align="center">
+  <img src="assets/banner.jpg" alt="ATS — XAUUSD Lab: AI Proposes, Deterministic ATS Authorizes" width="100%" />
+</div>
+
 # ATS — XAUUSD Laboratory
+
+> **Engineering Highlights — Why This Architecture Matters**
+>
+> While surviving trading strategies in `ATS` remain research-only with no profitability claims, the codebase demonstrates **safety-critical, fail-closed AI governance**:
+> - **Strict Authority Boundary:** Built on the invariant *"AI proposes; deterministic ATS authorizes."* Execution stays locked to `A2_PAPER` with zero implicit-allow paths and synthetic exit authority explicitly removed.
+> - **Epistemic & Data Provenance:** Rejects stale or future-timestamped broker feeds (`FUTURE_SOURCE_TIMESTAMP`) instead of guessing corrections, enforces SHA-verified immutable dataset replay (`NOT_ELIGIBLE` on corrupt/duplicate rows), and separates broker vs. tick volume.
+> - **Credential & Process Isolation:** Encrypts MT5 account credentials with user-bound Windows DPAPI, isolates per-account workers, and never blends quotes across brokers.
+> - **9-Job CI Quality Gate:** Enforces pinned lockfiles (`UV_FROZEN=1`, `pnpm --frozen-lockfile`), `ruff`, `mypy`, `eslint`, and PostgreSQL-backed `pytest` `durability` & `critical` safety suites.
+
+---
 
 ATS is a deterministic XAUUSD research and trading laboratory: AI and managed
 agents propose; the ATS authorization kernel and portfolio authority authorize.
